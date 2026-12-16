@@ -11,7 +11,7 @@
     "cookie-session": "^2.0.0-beta.3",
     "express": "^4.16.2",
     "express-session": "^1.15.6",
-    "forge-apis": "^0.4.3",
+    "forge-apis": "^0.9.11",
     "intl-tel-input": "^12.1.2",
     "jquery": "^3.2.1",
     "jstree": "^3.3.7",
@@ -21,7 +21,6 @@
     "request": "^2.83.0",
     "twilio": "^3.9.0"
   },
-  "devDependencies": {},
   "scripts": {
     "start": "NODE_ENV=production node start.js",
     "dev": "node start.js",
@@ -36,5 +35,14 @@
   "bugs": {
     "url": "https://github.com/augustogoncalves/data.management-nodejs-webhook/issues"
   },
-  "homepage": "https://github.com/augustogoncalves/data.management-nodejs-webhook#readme"
+  "homepage": "https://github.com/augustogoncalves/data.management-nodejs-webhook#readme",
+  "overrides": {
+    "axios": "^1.16.0",
+    "jsonwebtoken": "^9.0.2",
+    "request": {
+      "form-data": "^2.5.6",
+      "qs": "^6.16.3",
+      "tough-cookie": "^4.1.3"
+    }
+  }
 }
